@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="daa.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sorting Visualizer</h1>
+
+        <div class="controls">
+            <div class="input-section">
+                <label for="arrayInput">Enter numbers (comma-separated):</label>
+                <input type="text" id="arrayInput" value="5,2,9,1,7,3,8,4,6">
+                <button id="generateRandom">Generate Random Array</button>
+            </div>
+            
+            <div class="algorithm-selection">
+                <label for="algorithmSelect">Choose Algorithm:</label>
+                <select id="algorithmSelect">
+                    <optgroup label="Comparison Based">
+                        <option value="bubbleSort">Bubble Sort</option>
+                        <option value="selectionSort">Selection Sort</option>
+                        <option value="insertionSort">Insertion Sort</option>
+                        <option value="mergeSort">Merge Sort</option>
+                        <option value="quickSort">Quick Sort</option>
+                        <option value="heapSort">Heap Sort</option>
+                    </optgroup>
+                    <optgroup label="Non-Comparison Based">
+                        <option value="countingSort">Counting Sort</option>
+                        <option value="radixSort">Radix Sort</option>
+                    </optgroup>
+                </select>
+                <button id="sortButton">Sort Array</button>
+            </div>
+        </div>
+
+        <div class="visualization-area">
+            <div id="arrayContainer" class="array-container"></div>
+        </div>
+
+        <div class="performance-area">
+            <h2>Performance Metrics</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h3>Current Algorithm Run</h3>
+                    <p>Algorithm: <span id="currentAlgorithmName">N/A</span></p>
+                    <p>Time Taken: <span id="timeTaken">0ms</span></p>
+                    <p>Comparisons: <span id="comparisons">0</span></p>
+                    <p>Swaps: <span id="swaps">0</span></p>
+                    <p>Time Complexity (Theoretical): <span id="timeComplexity">N/A</span></p>
+                </div>
+                <div class="metric-card">
+                    <h3>All Algorithms Comparison</h3>
+                    <table id="comparisonTable">
+                        <thead>
+                            <tr>
+                                <th>Algorithm</th>
+                                <th>Time Taken (ms)</th>
+                                <th>Comparisons</th>
+                                <th>Swaps</th>
+                                <th>Complexity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                    <button id="runAllButton">Run All for Comparison</button>
+                    <button id="clearComparison">Clear Comparison</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="daa.js"></script>
+</body>
+</html>
